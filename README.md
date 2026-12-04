@@ -227,3 +227,9 @@ Open the PDF for the agent you care about, or read them in order from Agent 1 to
 ## 👤 Author
 
 **Srini Pusuluri** · [GitHub](https://github.com/srinipusuluri)
+
+---
+
+## 📬 Connect with me
+
+Suggestions, questions or job opportunities? Reach me on LinkedIn: **[Srinivasa Pusuluri](https://www.linkedin.com/in/pusulurisrinivasa/)**
